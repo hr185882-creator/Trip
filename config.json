@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "capital": 0.25,
+    "operational": 0.25,
+    "policy": 0.20,
+    "institutional_language": 0.15,
+    "behavioral": 0.10,
+    "rumor": 0.05
+  },
+  "signal_tiers": {
+    "hard": 3,
+    "semi_hard": 2,
+    "soft": 1
+  },
+  "thresholds": {
+    "review": 3.5,
+    "alert": 5.0
+  }
+}
