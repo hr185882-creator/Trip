@@ -1,0 +1,7 @@
+{
+  "name": "record-lock-beta",
+  "private": true,
+  "scripts": {
+    "build": "rm -rf dist && mkdir dist && tar -xzf record-lock-site.tar.gz -C dist"
+  }
+}
